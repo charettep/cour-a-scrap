@@ -1,0 +1,53 @@
+/* Editor refinements for Cour à Scrap block theme */
+:root {
+    --cas-bg: #0b1119;
+    --cas-surface: #111c2b;
+    --cas-ink: #e9edf5;
+    --cas-muted: #9aa4b5;
+    --cas-accent: #ff7a45;
+    --cas-accent-2: #2dd4bf;
+}
+
+body.block-editor-page {
+    background: var(--cas-bg);
+    color: var(--cas-ink);
+}
+
+.block-editor-writing-flow {
+    background: var(--cas-bg);
+}
+
+.editor-styles-wrapper {
+    background: var(--cas-bg);
+    color: var(--cas-ink);
+    font-family: 'Space Grotesk', 'Manrope', 'Segoe UI', sans-serif;
+    line-height: 1.6;
+}
+
+.editor-styles-wrapper .wp-block {
+    max-width: 1200px;
+}
+
+.wp-block-button .wp-block-button__link {
+    border-radius: 12px;
+    font-weight: 700;
+    background: var(--cas-accent);
+    color: #0b0b0b;
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link,
+.wp-block-button.ghost .wp-block-button__link {
+    background: transparent;
+    color: var(--cas-accent);
+    border: 1px solid var(--cas-accent);
+}
+
+.wp-block-group,
+.wp-block-columns,
+.wp-block-column,
+.wp-block-cover,
+.wp-block-media-text {
+    border-radius: 16px;
+}
+
+p.has-text-color.has-muted-color { color: var(--cas-muted); }

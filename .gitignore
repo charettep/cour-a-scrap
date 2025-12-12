@@ -1,0 +1,43 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+*.env.*
+.envrc
+.secrets*
+secrets.*
+
+# Virtual environments
+.venv
+venv/
+
+# SSH keys and credentials
+.ssh/
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Service credentials/configs
+.aws/
+.npmrc
+.pypirc
+
+# Database dumps
+db/
+*.sql
+*.sqlite
+*.db
+*.dump
+
+# Wordpress default files
+*hello.php
+*twentytwentyfour/
+*twentytwentythree/

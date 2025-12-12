@@ -1,0 +1,9 @@
+<svg width="240" height="72" viewBox="0 0 240 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="239" height="71" rx="16" fill="#0B1119" stroke="#2DD4BF" stroke-width="1"/>
+<path d="M26 20C26 16.6863 28.6863 14 32 14H88C91.3137 14 94 16.6863 94 20V52H32C28.6863 52 26 49.3137 26 46V20Z" fill="#111C2B" stroke="#FF7A45" stroke-width="2"/>
+<path d="M40 26H64" stroke="#FF7A45" stroke-width="3" stroke-linecap="round"/>
+<path d="M36 34H72" stroke="#FF7A45" stroke-width="3" stroke-linecap="round"/>
+<path d="M40 42H64" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round"/>
+<text x="106" y="38" fill="#E9EDF5" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="20" font-weight="700">Cour à Scrap</text>
+<text x="106" y="56" fill="#9AA4B5" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="12" font-weight="600">Pièces usagées · Québec</text>
+</svg>

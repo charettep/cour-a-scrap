@@ -1,0 +1,14 @@
+{
+  "name": "cour-a-scrap",
+  "version": "1.0.0",
+  "description": "Thème bloc Cour à Scrap – casse auto, inventaire et promos.",
+  "private": true,
+  "scripts": {
+    "format": "prettier --write '**/*.{json,css,md,php,html}'",
+    "lint:theme": "wp-scripts lint-style"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.5.0",
+    "prettier": "^3.2.5"
+  }
+}

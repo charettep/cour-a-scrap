@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schemas.wp.org/wp/6.7/theme.json",
+  "version": 3,
+  "title": "Clair",
+  "slug": "clair",
+  "settings": {
+    "color": {
+      "palette": [
+        { "name": "Fond", "slug": "bg", "color": "#f7f9fb" },
+        { "name": "Surface", "slug": "surface", "color": "#ffffff" },
+        { "name": "Texte", "slug": "ink", "color": "#0f172a" },
+        { "name": "Muet", "slug": "muted", "color": "#4b5563" },
+        { "name": "Accent", "slug": "accent", "color": "#ff7a45" },
+        { "name": "Accent 2", "slug": "accent-2", "color": "#0ea5e9" }
+      ]
+    },
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Space Grotesk",
+          "slug": "space-grotesk",
+          "fontFamily": "'Space Grotesk', 'Manrope', 'Segoe UI', sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Space Grotesk",
+              "src": [ "https://fonts.gstatic.com/s/spacegrotesk/v15/V8mDoQDjQSkFtoL2F8nYZAnG9Vrt8MOt.woff2" ],
+              "fontWeight": "400 700",
+              "fontStyle": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
